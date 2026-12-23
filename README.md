@@ -79,6 +79,7 @@ On your PS2 you will need to edit your network configurations. Killzone does not
 | [ATV Offroad Fury 3](#atv-offroad-fury-3) | SCUS_974.05 | 10334 | atv3-prod.muis.pdonline.scea.com | ✅ |
 | [ATV Offroad Fury 4](#atv-offroad-fury-4) | SCUS_974.79 | 20354 | atv4unified.ps2.online.scea.com | ✅ |
 | [Hot Shots Golf Fore!](#hot-shots-golf-fore) | SCUS_974.01 | 10584 | hotshotsgolf-prod.muis.pdonline.scea.com | ✅ |
+| [Jak X Combat Racing](#jak-x-combat-racing) | SCUS_974.02| 10994 | jakx-prod.muis.pdonline.scea.com | ✅ |
 | [Killzone](#killzone) | SCUS_974.02 | 10724 | killzone-prod.muis.pdonline.scea.com | ❌ |
 | [Killzone](#killzone) | SCES_520.04 | 10444 | killzone-master.online.scee.com | ❌ |
 | [Ratchet & Clank: Deadlocked](#ratchet-and-clank-deadlocked-and-up-your-arsenal) | SCUS_974.65 | 11184 | ratchetdl-prod.pdonline.scea.com| ✅ |
@@ -111,6 +112,10 @@ Go online and once the payload is sent down the game will boot your ELF file.
 ### Hot Shots Golf Fore
 [Video Example](https://www.youtube.com/watch?v=2mX0pZo6X6U)  
 The game will get to the Connecting to universe server and the screen will flash a few times. Then your ELF will load.
+
+### Jak X Combat Racing
+[Video Example](https://www.youtube.com/watch?v=WQlNsY1iDrs)  
+Go online and create a profile if you haven't already. You can make the account whatever you want as this information never gets sent up to the memdusa server. Once it starts to connect to the server your elf will load.  
 
 ### Killzone
 [Video Example](https://www.youtube.com/watch?v=hh-WkmxmWK8)  

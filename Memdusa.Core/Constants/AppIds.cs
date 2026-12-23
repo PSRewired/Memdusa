@@ -4,6 +4,7 @@ public enum AppIds
 {
     ARC_The_Lad_EndOfDarkness_NTSC = 10984, //SLUS_211.65 
     ATV_Offroad_Fury_3_NTSC = 10334, //SCUS_974.05
+    JakX_Combat_Racing_NTSC = 10994, //SCUS_974.29
     Hot_Shots_Golf_Fore_NTSC = 10584, //SCUS_974.01
     KillZone_NTSC = 10724, //SCUS_974.02
     Killzone_PAL = 10444, //SCES_520.04
